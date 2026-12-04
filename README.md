@@ -6,4 +6,4 @@ Hosted copies of the browser (WebAssembly) builds of [LightCraft Classic](https:
 - Specific version: `/lightcraft-classic/v<version>/`
 - Version list: `/lightcraft-classic/versions.json`
 
-Each version folder is the unmodified contents of upstream's browser build zip from the matching release. A scheduled workflow mirrors new releases.
+Each version folder is the unmodified contents of upstream's browser build zip from the matching release. One exception: GitHub refuses files over 100 MB, so where a program file is larger than that, `scripts/shrink.py` stores it compressed (`.wasm.gz`) and adds a short script to `index.html` that unpacks it as the app loads. A scheduled workflow mirrors new releases.
